@@ -17,4 +17,5 @@ build-backend = "hatchling.build"
 
 [project.entry-points."herbie.plugins"]
 refs = "herbie_plugin_rrfs:refs"
-# rrfs = "herbie_plugin_rrfs:rrfs"
+rrfs_ls = "herbie_plugin_rrfs:rrfs_ls"
+rrfs_subh = "herbie_plugin_rrfs:rrfs_subh"
